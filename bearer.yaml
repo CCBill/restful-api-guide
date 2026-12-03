@@ -24,6 +24,7 @@ paths:
            application/json:
              schema:
                type: object
+               required: ["access_token", "token_type", "expires_in"] 
                properties:
                  access_token:
                    type: string
@@ -34,9 +35,6 @@ paths:
                  expires_in:
                    type: integer
                    description: The lifetime in seconds of the access token.
-                 scope:
-                   type: string
-                   description: The scopes associated with the token.
        '400':
          description: Bad request
      x-code-samples:
